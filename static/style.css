@@ -8,9 +8,9 @@
   --color-border: #dde1e5;
   --color-logo: #1a3e34;
 
-  --background-decoration-top: url(images/taust-laine-ules.svg);
-  --background-decoration-bottom: url(images/taust-laine-alla.svg);
-  --kriipsud: url(images/kriipsud.svg);
+  --background-decoration-top: url(/static/images/taust-laine-ules.svg);
+  --background-decoration-bottom: url(/static/images/taust-laine-alla.svg);
+  --kriipsud: url(/static/images/kriipsud.svg);
 }
 
 html {
