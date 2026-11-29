@@ -5,7 +5,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urljoin
 
-import euronics_bs4_sqlite3 as get_euronics_db
+import scraper_euronics as get_euronics_db
 
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "euronics" / "euronics.db"
