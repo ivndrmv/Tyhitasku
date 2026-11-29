@@ -8,9 +8,9 @@
   --color-border: #dde1e5;
   --color-logo: #1a3e34;
 
-  --background-decoration-top: url(Images/taust-laine-ules.svg);
-  --background-decoration-bottom: url(Images/taust-laine-alla.svg);
-  --kriipsud: url(Images/kriipsud.svg);
+  --background-decoration-top: url(images/taust-laine-ules.svg);
+  --background-decoration-bottom: url(images/taust-laine-alla.svg);
+  --kriipsud: url(images/kriipsud.svg);
 }
 
 html {
@@ -188,10 +188,10 @@ body {
     gap: 0.7rem;
     min-width: 0;
 
-    /* img {
+    img {
       width: 1.2rem;
       margin-left: 1rem;
-    } */
+    }
 
     input {
       flex: 1;
@@ -334,11 +334,6 @@ body {
 
 .product-list {
   list-style: none;
-
-  #nothing-found {
-    padding-left: 1.7rem;
-    padding-block: 0.6rem 2rem;
-  }
 }
 
 .product-row {
@@ -464,12 +459,12 @@ footer {
     color: #fff;
   }
 
-  /* .footer-brand img {
+  .footer-brand img {
     display: block;
     height: 3.4rem;
     width: auto;
     rotate: -13deg;
-  } */
+  }
 
   .footer-brand span {
     color: #fff;
