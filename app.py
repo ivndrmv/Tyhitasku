@@ -9,7 +9,7 @@ import scraper_euronics as get_euronics_db
 
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "euronics" / "euronics.db"
-CSS_PATH = BASE_DIR / "static" / "main-style.css"
+CSS_PATH = BASE_DIR / "static" / "style.css"
 WEBSITE = "https://www.euronics.ee"
 HOST = "127.0.0.1"
 PORT = 5000
@@ -115,7 +115,7 @@ def render_page(products: list[dict]) -> str:
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/static/main-style.css" />
+    <link rel="stylesheet" href="/static/style.css" />
     <title>Otsingutulemused</title>
   </head>
   <body>
@@ -193,7 +193,7 @@ class Handler(BaseHTTPRequestHandler):
 
         if path == "/":
             self.show_products()
-        elif path == "/static/main-style.css":
+        elif path == "/static/style.css":
             self.show_css()
         else:
             self.send_error(404)
@@ -216,7 +216,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             body = CSS_PATH.read_bytes()
         except FileNotFoundError:
-            self.send_error(404, "main-style.css not found")
+            self.send_error(404, "style.css not found")
             return
 
         self.send_content(body, "text/css; charset=utf-8")
