@@ -53,7 +53,7 @@ body {
   display: flex;
   align-items: center;
   gap: 2rem;
-  padding: 1.5rem, 3rem;
+  padding: 1.5rem 3rem;
   position: relative;
   z-index: 10;
 }
@@ -235,7 +235,7 @@ footer {
   /*&:last-child {
     padding-right: 5rem;
   }*/
-  
+
   .copyright {
     flex-basis: 100%;
     padding-top: 1rem;
