@@ -19,12 +19,13 @@
 
 > hetkel kogume pakkumisi **Euronicsist**. Poode on tulemas hiljem juurde.
 
-## Meeskond
+## Meeskond ja tööjaotus
 
 Oleme ülikooli üliõpilased ja ehitame tühitasku projekti, sest teame ise, mis tunne on, kui pole piisavalt raha, et lubada endale uusi asju.
 
 | Liige | Peamine roll | Vastutab |
-| ----- | ------------ | ---------|
 | Taavi | Frontend ja kujundus | Disain, HTML/CSS |
 | Roland | Andmete kogumine | Scraper ja andmete salvestus |
 | Ivan | Otsing | Otsinguriba ja sorteerimine |
+
+#
