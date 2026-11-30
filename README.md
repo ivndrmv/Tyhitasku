@@ -1,7 +1,7 @@
 <div align="center">
-### Tühitasku
+Tühitasku
 
-### Leia soovitu. Maksa vähem.
+Leia soovitu. Maksa vähem.
 
 *Eestikeelne tehnika sooduspakkumiste otsing üliõpilastele, kelle taskud on tihti tühjad.*
 
