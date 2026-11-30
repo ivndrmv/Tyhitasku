@@ -1,3 +1,5 @@
+<img width="128" height="128" alt="wallet-128" src="https://github.com/user-attachments/assets/45c5b57b-d942-4e1d-aafd-6221ce342255" />
+
 <div align="center">
   
 # Tühitasku
