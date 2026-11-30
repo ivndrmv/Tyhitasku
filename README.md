@@ -9,11 +9,15 @@
 
 </div>
 
+
+
+
 ## Miks tühitasku?
 
 Üliõpilase elu on kallis: tehnika, kodumasinad ja muud vajalik võivad kuu eelarve ära süüa. Soodukaid leidub küll, kuid need on laiali erinevates poodides ja nende leidmine võtab aega.
 
 **tühitasku koondab pakkumised ühte kohta**, et sa ei peaks iga poe lehte eraldi läbi klõpsima. Kirjuta, mida otsid, ja näed kohe, kus on soodsam.
+
 
 ## Mis hetkel olemas on?
 
@@ -23,6 +27,7 @@
 - **Eestikeelne ja eestlastele:** pakkumised on Eesti e-poodidest.
 
 > hetkel kogume pakkumisi **Euronicsist**. Poode on tulemas hiljem juurde.
+
 
 ## Meeskond ja tööjaotus
 
@@ -34,4 +39,19 @@ Oleme ülikooli üliõpilased ja ehitame tühitasku projekti, sest teame ise, mi
 | Roland | Andmete kogumine | Scraper ja andmete salvestus |
 | Ivan | Otsing | Otsinguriba ja sorteerimine |
 
-#
+
+# Edasised plaanid
+
+- Rohkem poode
+- Parem sorteerimine ja filtreerimine
+
+
+## Kontakt
+
+Küsimuste või ettepanekute korral vaadake veebilehe lehte **Kontakt**.
+
+---
+
+<div align="center"
+Tehtud üliõpilaste poolt üliõpilastele 💚
+  </div>
