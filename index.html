@@ -7,29 +7,43 @@
     <script src="/static/js/script.js" defer></script>
     <title>Tühitasku</title>
   </head>
+
+  <!-- BODY: everything the user sees on the page -->
   <body>
+    <!-- Main content container (holds the background waves, see CSS .page) -->
     <div class="page">
+
+      <!-- HEADER: contains the logo -->
       <header class="site-header">
+        <!-- The logo is a link to the home page -->
         <a class="logo" href="index.html">
+          <!-- Empty alt="" means the image is decorative and screen readers skip it -->
           <img src="/static/images/wallet-128-roheline.png" alt="" />
           <span>tühitasku</span>
         </a>
       </header>
 
+      <!-- MAIN PART OF THE PAGE (hero): heading, subheading and search bar -->
       <main class="hero">
+        <!-- Main heading -->
         <h1>
           Leia soovitu.
           <span>Maksa vähem.</span>
         </h1>
+        <!-- Subheading -->
         <p>Leia parimad pakkumised Eesti e-poodidest.</p>
 
+        <!-- SEARCH FORM: sends the query to /search (using the GET method, so the search term appears in the URL, e.g. /search?query=milk) -->
         <form class="search-bar" action="/search" method="GET">
+          <!-- Input field together with the icon -->
           <div class="search-field">
+            <!-- Magnifying glass icon (decorative, so the alt is empty) -->
             <img
               src="/static/images/search-icon.svg"
               alt=""
               class="search-icon"
             />
+             <!-- Text input; name="query" is the name of the URL parameter. -->
             <input
               type="text"
               name="query"
@@ -37,6 +51,7 @@
               aria-label="Otsing"
             />
           </div>
+          <!-- Search button: submits the form -->
           <button type="submit">
             Otsi soodukaid <span aria-hidden="true"></span>
           </button>
@@ -44,21 +59,26 @@
       </main>
     </div>
 
+    <!-- FOOTER: placed outside the .page container so it stays at the bottom of the page -->
     <footer>
+      <!-- Footer logo and slogan -->
       <div class="footer-brand">
-        <a class="logo" href="index.html"">
+        <a class="logo" href="index.html">
+          <!-- White logo variant because the footer background is dark -->
           <img src="/static/images/wallet-128-valge.png" alt="" />
           <span>tühitasku</span>
         </a>
         <p class="slogan">Vähem kulutamist. Rohkem leidmist.</p>
       </div>
 
+      <!-- Footer navigation links to other pages -->
       <nav>
         <a href="about.html">Meist</a>
         <a href="contact.html">Kontakt</a>
         <a href="terms.html">Kasutustingimused</a>
       </nav>
 
+      <!-- Copyright line; &copy; is displayed as the © symbol -->
       <p class="copyright">
         &copy; 2026 Tühitasku. Kõik õigused on KINDLASTI kaitstud.
       </p>
