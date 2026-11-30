@@ -53,5 +53,7 @@ Küsimuste või ettepanekute korral vaadake veebilehe lehte **Kontakt**.
 ---
 
 <div align="center"
+  
 Tehtud üliõpilaste poolt üliõpilastele 💚
-  </div>
+
+</div>
