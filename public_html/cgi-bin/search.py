@@ -67,16 +67,17 @@ def render_page(products: list[dict], otsing="", sort="discount_desc") -> str:
     rows = "".join(render_row(product) for product in products)
     count = len(products)
     count_word = "pakkumine" if count == 1 else "pakkumist"
-    count_shop = '0' if count == 0 else '1'
+    count_shop = "0" if count == 0 else "1"
     search_words = f'Tulemused otsingule "{otsing}"'
-    if otsing == '':
-        search_words = 'Kõik tooded'
+    if otsing == "":
+        search_words = "Kõik tooded"
 
     return f"""<!doctype html>
     <html lang="et">
         <head>
             <meta charset="UTF-8" />
             <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <link rel="icon" href="/~kutsei/static/images/wallet-128-roheline.png">
             <link rel="stylesheet" href="{CSS}" />
             <title>Otsingutulemused</title>
         </head>
@@ -184,5 +185,5 @@ def main():
     send(render_page(products, otsing, sort))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
