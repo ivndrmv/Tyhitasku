@@ -1,3 +1,8 @@
+<!--
+  Description: HTML Contact page with our contacts and information
+  Author: Taavi
+-->
+
 <!doctype html>
 <html lang="et">
   <head>
@@ -6,25 +11,38 @@
     <link rel="stylesheet" href="/static/css/secondary-pages.css" />
     <title>Kontakt</title>
   </head>
+  <!-- BODY: everything the user sees on the page -->
   <body>
+    <!-- Main content container -->
     <div class="page">
+
+      <!-- HEADER: contains the logo -->
       <header class="header">
+        <!-- The logo is a link to the home page -->
         <a class="logo" href="MainV2-leht.html">
+          <!-- Empty alt="" means the image is decorative and screen readers skip it -->
           <img src="/static/images/wallet-128-roheline.png" alt="" />
           <span>tühitasku</span>
         </a>
       </header>
+      <!-- MAIN PART OF THE PAGE -->
       <main class="main">
+        <!-- Page intro: heading and slogan -->
         <div class="hero">
           <h1>Kontakt</h1>
           <p>Küsimus või ettepanek? Anna meile teada.</p>
         </div>
+
+        <!-- Card that groups all the text sections into one box -->
         <div class="card">
+
+          <!-- Section 1: Our Email -->
           <section>
             <h2>E-post</h2>
             <p>[E-POSTI AADRESS]</p>
           </section>
 
+          <!-- Section 2: what we do -->
           <section>
             <h2>Mida me teeme</h2>
             <p>
@@ -34,6 +52,7 @@
             </p>
           </section>
 
+          <!-- Section 3: our goal -->
           <section>
             <h2>Meie eesmärk</h2>
             <p>
@@ -45,20 +64,26 @@
       </main>
     </div>
 
+    <!-- FOOTER -->
     <footer>
+      <!-- Footer logo and slogan -->
       <div class="footer-brand">
         <a class="logo" href="index.html">
+          <!-- White logo variant because the footer background is dark -->
           <img src="/static/images/wallet-128-valge.png" alt="" />
           <span>tühitasku</span>
         </a>
         <p class="slogan">Vähem kulutamist. Rohkem leidmist.</p>
       </div>
+
+      <!-- Footer navigation links to other pages -->
       <nav>
         <a href="about.html">Meist</a>
         <a href="contact.html">Kontakt</a>
         <a href="terms.html">Kasutustingimused</a>
       </nav>
 
+      <!-- Copyright line; &copy; is displayed as the © symbol -->
       <p class="copyright">
         © 2026 Tühitasku. Kõik õigused on KINDLASTI kaitstud.
       </p>
