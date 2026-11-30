@@ -3,37 +3,49 @@
     and allows users to search for discounted products.
     Authors: Roland and Ivan
 -->
+
 <!DOCTYPE html>
 <html lang="et">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Stylesheet and external font. -->
     <link rel="stylesheet" href="style-main-leht.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>Ära maksa rohkem</title>
 </head>
 <body>
+    <!-- Header with the website title and description. -->
     <header>
         <h1>Ära maksa rohkem.</h1>
         <h2>Otsi soodsamalt.</h2> 
         <p>Leia parimad pakkumised Eesti e-poodidest.</p>
+
+        <!-- Search bar that sends the user's query to the server. -->
         <form class='search-bar' action="/search" method="GET">
             <img src="/Images/search-icon.svg" alt="search-icon" class="search-icon">
             <input type="text" name="query" placeholder="Mida soovid soodsamalt leida?">
             <button type="submit">Otsi</button>
         </form>
     </header>
+
+    <!-- Main section displaying product offers. -->
     <main>
         <section>
             <h2>Kõik tooted</h2>
 
+            <!-- Displays the number of offers and stores. -->
             <div class="product-count">
             <p>4 pakkumist &middot; 3 poodi</p>
             <p>Näidispakkumised</p>
             </div>
-        
+
+            <!-- Product table with prices, discounts and store links. -->
             <div class="product-table-wrapper">
                 <table class="product-table">
+
+                    <!-- Product table column headings. -->
                     <thead>
                         <tr>
                             <th>Toode ja pood</th>
@@ -42,6 +54,8 @@
                             <th>Link</th>
                         </tr>
                     </thead>
+
+                    <!-- Sample products and their details. -->
                     <tbody>
                         <tr>
                             <td class="product-column">
@@ -123,12 +137,16 @@
                                 <a href="{{ product.url }}" target="_blank" rel="noopener noreferrer">Vaata poes <span>&nearr;</span></a>
                             </td>
                         </tr>
+
+                        <!-- End of the product list. -->
                         <tr>
                             <td colspan="4">Pakkumisi rohkem ei leitud.</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
+
+            <!-- Reminder to check the final price and availability. -->
             <p id="tabel-footer">Lõplikku hinda ja saadavust vaata poe lehelt.</p>
         </section>
     </main>
