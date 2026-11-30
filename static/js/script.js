@@ -3,7 +3,23 @@
           Juhul kui kasutaja pole teinud mõnda aega otsingu riba aktiivseks,
           muudab sujuvalt algse teksti (Mida soovid soodsamalt leida?) -> soovitus -> teine soovitus -> ja nii edasi.
           Kui kasutaja teeb otsinguriba aktiivseks siis toob tagasi algse teksti (Mida soovi soodsamalt leida?).
- * Viide: Kood on tehtud AI poolt ning kohandatud ja muudetud mõningad muutujad Taavi poolt
+ * Viide: See kood on kokku pandud mitmetest allikatest ja videotest:
+           Allikad:  
+                     Algolia. (u.a.). Animated placeholders. Algolia Docs.
+                     https://www.algolia.com/doc/guides/solutions/ecommerce/search/autocomplete/animated-placeholder
+
+                     Maketechstuff. (2023, 27. september). Create custom dynamic placeholder using
+                     HTML, CSS & JavaSscript. Step by step. Make Tech Stuff.
+                     https://maketechstuffs.blogspot.com/2023/09/create-custom-dynamic-placeholder.html
+
+                     Maboud, I. (2020, 9. oktoober). Let's create an expandable search bar on
+                     vanilla JS and CSS with animation. Medium.
+                     https://medium.com/@ipenywis/lets-create-an-expandable-search-bar-on-vanilla-js-and-css-with-animation-86be759c8e49
+
+                     MDN Web Docs. (u.a.). Window: setTimeout() method. Mozilla.
+                     https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout
+                     
+                     
  */
 
 // Otsib lehelt otsinguvälja (input), mille placeholderit hakatakse muutma
