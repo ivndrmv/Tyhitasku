@@ -2,7 +2,7 @@
 
 ### Leia soovitu. Maksa vähem.
 
-*Eestikeelne sooduspakkumiste otsing üliõpilastele, kelle taskud on tihti tühjad.*
+*Eestikeelne tehnika sooduspakkumiste otsing üliõpilastele, kelle taskud on tihti tühjad.*
 
 ## Miks tühitasku?
 
@@ -17,4 +17,14 @@
 - **Sorteerimine:** saab järjestada tooted endale sobivalt.
 - **Eestikeelne ja eestlastele:** pakkumised on Eesti e-poodidest.
 
-> hetkel kogume pakkumisi **Euronicsist**. Poode on tulemas juurde
+> hetkel kogume pakkumisi **Euronicsist**. Poode on tulemas hiljem juurde.
+
+## Meeskond
+
+Oleme ülikooli üliõpilased ja ehitame tühitasku projekti, sest teame ise, mis tunne on, kui pole piisavalt raha, et lubada endale uusi asju.
+
+| Liige | Peamine roll | Vastutab |
+| ----- | ------------ | ---------|
+| Taavi | Frontend ja kujundus | Disain, HTML/CSS |
+| Roland | Andmete kogumine | Scraper ja andmete salvestus |
+| Ivan | Otsing | Otsinguriba ja sorteerimine |
