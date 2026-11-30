@@ -1,5 +1,5 @@
 <div align="center">
-# Tühitasku
+### Tühitasku
 
 ### Leia soovitu. Maksa vähem.
 
