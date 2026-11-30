@@ -1,0 +1,244 @@
+:root {
+  --color-primary: #25292e;
+  --color-secondary: #777e87;
+  --color-accent-primary: #1c782d;
+  --color-accent-secondary: #044d15;
+  --color-brand: #0e5345;
+  --color-background: #ededed;
+  --color-border: #dde1e5;
+  --color-logo: #1a3e34;
+
+  --background-decoration-top: url(/~kutsei/static/images/taust-laine-ules.svg);
+  --background-decoration-bottom: url(/~kutsei/static/images/taust-laine-alla.svg);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+
+  & *::selection {
+    background: #0072da;
+    color: white;
+  }
+}
+
+.page {
+  flex: 1;
+  padding: 2rem 3rem 9rem;
+  background-image:
+    var(--background-decoration-top), var(--background-decoration-bottom);
+  background-repeat: no-repeat;
+  background-position:
+    right top,
+    left bottom;
+  background-size:
+    28.4vw auto,
+    30.9vw auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.5rem, 3rem;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  img {
+    display: block;
+    height: 4.25rem;
+    width: auto;
+    rotate: -13deg;
+    transition: transform 0.25s ease;
+  }
+
+  &:hover img,
+  &:focus-visible img {
+    transform: rotate(-5deg);
+  }
+
+  span {
+    font-family: "Fira Sans", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-logo);
+    transition: transform 0.25s ease;
+  }
+
+  &:hover span,
+  &:focus-visible span {
+    transform: translateX(0.4rem);
+  }
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 20px 80px 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.hero h1,
+.hero p,
+.search-bar {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fade-up 0.6s ease forwards;
+}
+.hero p {
+  animation-delay: 0.3s;
+}
+.search-bar {
+  animation-delay: 0.45s;
+}
+
+@keyframes fade-up {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2d5a4c;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 850px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  padding: 10px 40px;
+}
+
+section {
+  padding: 28px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+section:last-child {
+  border-bottom: none;
+}
+
+h2 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.5rem 3rem 1.25rem;
+  margin-top: -1px;
+  /*line-height: 1.4;*/
+  background-color: var(--color-brand);
+
+  & * {
+    color: #fff;
+  }
+
+  .footer-brand img {
+    display: block;
+    height: 3.4rem;
+    width: auto;
+    rotate: -13deg;
+  }
+
+  .footer-brand span {
+    color: #fff;
+  }
+
+  .slogan {
+    margin-top: 1rem;
+    font-weight: 600;
+  }
+
+  nav a {
+    padding: 0 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+
+    & + a {
+      border-left: 2px solid #fff;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  /*&:last-child {
+    padding-right: 5rem;
+  }*/
+  
+  .copyright {
+    flex-basis: 100%;
+    padding-top: 1rem;
+    border-top: 1px solid rgb(255 255 255 / 0.3);
+  }
+}
