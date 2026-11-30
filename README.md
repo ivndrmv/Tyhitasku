@@ -1,2 +1,5 @@
 # Tyhitasku
-Hinnaagregaatori projekt(Sissejuhatus erialasse)
+
+# Tühitasku
+
+### Leia soovitu. Maksa vähem.
