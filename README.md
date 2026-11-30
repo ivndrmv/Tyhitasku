@@ -1,5 +1,11 @@
-# Tyhitasku
-
 # Tühitasku
 
 ### Leia soovitu. Maksa vähem.
+
+*Eestikeelne sooduspakkumiste otsing üliõpilastele, kelle taskud on tihti tühjad.*
+
+## Miks tühitasku?
+
+Üliõpilase elu on kallis: tehnika, kodumasinad ja muud vajalik võivad kuu eelarve ära süüa. Soodukaid leidub küll, kuid need on laiali erinevates poodides ja nende leidmine võtab aega.
+
+**tühitasku koondab pakkumised ühte kohta**, et sa ei peaks iga poe lehte eraldi läbi klõpsima. Kirjuta, mida otsid, ja näed kohe, kus on soodsam.
