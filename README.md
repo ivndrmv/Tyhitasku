@@ -53,7 +53,8 @@ Küsimuste või ettepanekute korral vaadake veebilehe lehte **Kontakt**.
 
 Kui kedagi huvitab siis siin on meie algne ja uuendatud veebilehe disain tehtud Figmas
 
-> Algne: https://www.figma.com/design/eVkIPaczRzAMQvmu2fFFGE/ALG?node-id=0-1&t=37HXuztw7r6djOJa-1 \n
+> Algne: https://www.figma.com/design/eVkIPaczRzAMQvmu2fFFGE/ALG?node-id=0-1&t=37HXuztw7r6djOJa-1
+> 
 > Lõpp: https://www.figma.com/design/anfnNbamRyKilJuMj4oMQK/L%C3%95PP?t=37HXuztw7r6djOJa-1
 
 ---
