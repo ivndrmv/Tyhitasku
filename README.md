@@ -35,7 +35,7 @@ Oleme ülikooli üliõpilased ja ehitame tühitasku projekti, sest teame ise, mi
 | Liige | Peamine roll | Vastutab |
 | ----- | ------------ | -------- |
 | Taavi | Frontend ja kujundus | Disain, HTML/CSS |
-| Roland | Andmete kogumine | Scraper ja andmete salvestus |
+| Roland | Andmete kogumine | Scraper ja andmete salvestus/kuvamine |
 | Ivan | Otsing | Otsinguriba ja sorteerimine |
 
 
